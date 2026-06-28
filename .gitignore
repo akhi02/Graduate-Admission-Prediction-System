@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Large project artifacts — do NOT commit (exceed GitHub limits)
+*.mp4
+*.zip
+*.exe
+Anaconda3-*.exe
+*.iso
+
+# Streamlit
+.streamlit/secrets.toml
